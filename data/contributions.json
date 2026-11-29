@@ -2,41 +2,6 @@
   "username": "swarnendusahu10-dotcom",
   "days": [
     {
-      "date": "2025-11-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "level": 0,
-      "count": 0
-    },
-    {
       "date": "2025-11-30",
       "level": 0,
       "count": 0
@@ -1848,24 +1813,29 @@
     },
     {
       "date": "2026-11-27",
-      "level": 2,
-      "count": 3
+      "level": 1,
+      "count": 2
     },
     {
       "date": "2026-11-28",
-      "level": 3,
-      "count": 6
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
+      "level": 1,
+      "count": 1
     }
   ],
   "stats": {
-    "total": 111,
-    "current_streak": 3,
+    "total": 106,
+    "current_streak": 4,
     "longest_streak": 24,
     "best_day": {
       "date": "2026-11-21",
       "count": 8
     },
-    "active_days": 47,
+    "active_days": 48,
     "busiest_weekday": "Saturday",
     "monthly": {
       "2025-11": 0,
@@ -1880,11 +1850,11 @@
       "2026-08": 9,
       "2026-09": 3,
       "2026-10": 17,
-      "2026-11": 64
+      "2026-11": 59
     },
     "range": [
-      "2025-11-23",
-      "2026-11-28"
+      "2025-11-30",
+      "2026-11-29"
     ]
   }
 }
